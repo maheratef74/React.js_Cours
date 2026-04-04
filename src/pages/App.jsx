@@ -1,35 +1,49 @@
 import React from 'react'
-import './styles/theme.css'
+import '../styles/theme.css'
 import './App.css'
-import Navbar from './layouts/Navbar'
-import Footer from './layouts/Footer'
-import Hero from './sections/Hero'
-import Gallery from './sections/Gallery'
+import Navbar from '../components/Nav/Navbar'
+import Footer from '../components/Footer/Footer'
+import Hero from '../components/Hero/Hero'
+import Gallery from '../components/Gallery/Gallery'
 
 // Assets
-import heroBg from './assets/hero-bg.png'
-import workspaceImg from './assets/workspace.png'
-import abstract3dImg from './assets/abstract-3d.png'
+import heroBg from '../assets/hero-bg.png'
+import workspaceImg from '../assets/workspace.png'
+import abstract3dImg from '../assets/abstract-3d.png'
 
 function App() {
-  const galleryImages = [
+  const movies = [
     {
-      url: workspaceImg,
-      alt: 'Modern Workspace',
-      tag: 'Productivity',
-      title: 'Minimalist Focus'
+      id: 1,
+      name: 'The Dark Knight',
+      ticket: 50,
+      price: 15,
+      year: 2008,
+      image: workspaceImg
     },
     {
-      url: abstract3dImg,
-      alt: 'Abstract 3D Art',
-      tag: 'Creative',
-      title: 'Digital Dimension'
+      id: 2,
+      name: 'Inception',
+      ticket: 30,
+      price: 12,
+      year: 2010,
+      image: abstract3dImg
     },
     {
-      url: workspaceImg, // Reusing for demo if needed, or I'll generate one more
-      alt: 'Tech Setup',
-      tag: 'Performance',
-      title: 'Ultra Fast Workflow'
+      id: 3,
+      name: 'Interstellar',
+      ticket: 25,
+      price: 14,
+      year: 2014,
+      image: workspaceImg
+    },
+    {
+      id: 4,
+      name: 'The Matrix',
+      ticket: 40,
+      price: 10,
+      year: 1999,
+      image: abstract3dImg
     }
   ]
 
@@ -62,7 +76,7 @@ function App() {
           </div>
         </section>
 
-        <Gallery images={galleryImages} />
+        <Gallery movies={movies} />
       </main>
       <Footer />
     </div>
